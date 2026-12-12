@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.semicoasia_droid.lucidsigma",
+        "sha256_cert_fingerprints": ["45:83:8C:E7:1B:9F:8B:83:AB:75:00:F6:83:90:58:2C:E0:2E:DE:46:41:BF:6C:1E:76:C5:F6:15:6B:19:E1:2F"]
+      }
+    }]
